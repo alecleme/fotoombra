@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "1.8",
- "notes": "acquisizione guidata panoramiche (sagome, distretti), flash, fotocamera a schermo pieno, Tieni/Rifai dopo lo scatto, note per lo sviluppo",
+ "versionCode": 19,
+ "versionName": "1.9",
+ "notes": "sagome anatomiche, fotocamera stile telefono, riepilogo e ultime immagini, catalogo guide foto",
  "url": "https://alecleme.github.io/fotoombra/FotoOmbra.apk"
 }
