@@ -1,6 +1,6 @@
 {
- "versionCode": 21,
- "versionName": "1.10.1",
- "notes": "pose in orizzontale e senza viso ripetuto, posa precedente nelle panoramiche, messaggi in alto, foto scattate ed eliminate dal computer",
+ "versionCode": 22,
+ "versionName": "1.11",
+ "notes": "foto più nitide e 2× vero, avviso se non è a fuoco, sposta le foto, parametri laser, condividi da Google Foto, mappa comoda in orizzontale",
  "url": "https://alecleme.github.io/fotoombra/FotoOmbra.apk"
 }
