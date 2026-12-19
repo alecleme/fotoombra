@@ -1,6 +1,1 @@
-{
- "versionCode": 24,
- "versionName": "1.13",
- "notes": "foto più nitide (quattro scatti uniti), una sola scheda per lesione con clinica e dermoscopica, Unisci lesioni, schermata iniziale più semplice",
- "url": "https://alecleme.github.io/fotoombra/FotoOmbra.apk"
-}
+{"versionCode": 25, "versionName": "1.14", "notes": "giro guidato dei nei dalla foto, spunta su quelli già ripresi oggi, conferma di tutti i segni in un tocco, lesione e paziente sempre scritti durante lo scatto, traccia degli spostamenti", "url": "https://alecleme.github.io/fotoombra/FotoOmbra.apk"}
